@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css"></link>
+</head>
+<body>
+    <h1><i>Bill Calculator</i></h1>
+    <br>
+    <form id="form1" onsubmit="isSubmit(event)">
+         <table>
+             <tr>
+                 <td>
+                    Product Name
+                 </td>
+                 <td>
+                    <input type="text" placeholder="Product Name">
+                 </td>
+             </tr>
+
+              <tr>
+                 <td>
+                    Product Price in Rs.
+                 </td>
+                 <td>
+                    <input type="text" placeholder="Product Price" id="price">
+                 </td>
+             </tr>
+
+              <tr>
+                 <td>
+                    Quantity
+                 </td>
+                 <td>
+                    <input type="text" placeholder="Enter Quantity" id="quantity">
+                 </td>
+             </tr>
+
+              <tr>
+                 <td>
+                    Total Price in Rs.
+                 </td>
+                 <td>
+                    <p id="result"></p>
+                 </td>
+             </tr>
+
+              <tr>
+                 <td colspan="2">
+                    
+                    <button>submit</button>
+                 </td>
+             </tr>
+         </table>
+    </form>
+
+        <script src="index.js"></script>
+
+</body>
+</html>

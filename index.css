@@ -1,0 +1,25 @@
+#form1{
+    display: flex;
+    justify-content: center;
+}
+h1{
+    display: flex;
+    justify-content:center ;
+}
+table , td{
+    border: solid;
+    padding: 8px;
+    border-spacing: 10px;
+}
+
+table{
+    background-color: rgb(245, 117, 185);
+}
+
+td{
+    border-color: rgb(255, 255, 255);
+}
+
+table{
+    border-color: grey;
+}
